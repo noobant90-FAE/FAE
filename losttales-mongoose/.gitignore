@@ -1,0 +1,6 @@
+src/voice/
+.hyperframes/
+renders/
+__pycache__/
+# restore with: ffmpeg -i assets/mix.flac -c:a pcm_s24le assets/mix.wav
+assets/mix.wav
